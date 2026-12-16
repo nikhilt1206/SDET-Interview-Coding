@@ -6,6 +6,10 @@ public class HackathonScoreCalculator {
     public static void main(String[] args){
         String erica = "EMH";
         String bob = "HME";
+        if(erica.length()!=bob.length()){
+            System.err.println("Length of erica and bob should be same");
+            System.exit(0);
+        }
         HashMap<Character,Integer> scoreCard = new HashMap<>();
         scoreCard.put('E',1);
         scoreCard.put('M',3);
